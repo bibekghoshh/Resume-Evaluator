@@ -7,14 +7,23 @@
     "skills":["Python","React","Node.js","Postgresql"],
     "experience":{
         "total_years":2,
-        "designation":"Full stack Developer"
+        "roles": [
+            {
+                "designation": null,
+                "company": null,
+                "start_date": null,
+                "end_date": null
+            }
+        ]
     },
     "education":[
         {
             "degree":"B.Tech",
             "field":"Computer science",
             "institution":"XYZ university",
-            "Passout_year":2023
+            "graduation_year":2023
         }
-    ]
+    ],
+     "certifications": [],
+    "languages": []
 }

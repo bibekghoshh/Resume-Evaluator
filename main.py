@@ -1,31 +1,25 @@
-from groq import Groq
-from dotenv import load_dotenv
-import os
-from services.document_parser import ExtractResumeText
+import json
 
-load_dotenv()
+from services.document_parser import ExtractResumeText
+from services.resume_extractor import extractResumeInformation
+
 
 FilePath= "resumes/BibekGhosh.pdf"
 
+# Step 1 : Extract raw text from resume
 resumeText= ExtractResumeText(FilePath)
 
-print("======Extracted Resume Text:=======")
-print(resumeText)
+print("======\nExtracting resume information using groq:=======")
 
-# client = Groq(api_key=os.getenv("groq_api_key"))
+# step 2: send extracted text to Groq
+resumeData = extractResumeInformation(resumeText)
 
-# completion = client.chat.completions.create(
-#     model="openai/gpt-oss-120b",
-#     messages=[
-#         {
-#             "role": "system",
-#             "content": "You are a helpful assistant that evaluates resumes and provides feedback.",
-#         },
-#         {
-#             "role": "user",
-#             "content": "Please evaluate the following resume and provide feedback:\n\n[Insert Resume Content Here]",
-#         },
-#     ],
-# )
+#step 3 Display structured Json
+print(json.dumps(resumeData, indent=4))
 
-# print(completion.choices[0].message.content)
+# Step 4: Save JSON output
+with open("output/resume_data.json","w", encoding="utf-8") as file:
+    json.dump(resumeData, file, indent=4, ensure_ascii=False)
+
+print("\nResume information extracted Successfully !")
+

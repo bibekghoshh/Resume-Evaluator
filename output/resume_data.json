@@ -1,0 +1,74 @@
+{
+    "candidate": {
+        "name": "Bibek Ghosh",
+        "email": "bibek7478@gmail.com",
+        "phone": "7478828907"
+    },
+    "skills": [
+        "JavaScript",
+        "SQL",
+        "Java",
+        "HTML5",
+        "React.js",
+        "Redux Toolkit",
+        "Tailwind CSS",
+        "CSS3",
+        "Node.js",
+        "Express.js",
+        "PostgreSQL",
+        "MongoDB",
+        "Git",
+        "Chrome DevTools",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "REST APIs",
+        "System Design Basics",
+        "Performance Optimization",
+        "ASP.NET",
+        "VB.NET",
+        "jQuery",
+        "HTML",
+        "CSS",
+        "Electron"
+    ],
+    "experience": {
+        "total_years": 2.5,
+        "roles": [
+            {
+                "designation": "Software developer",
+                "company": "Turbomodus Private Limited",
+                "start_date": "July 2026",
+                "end_date": "Dec 2026"
+            },
+            {
+                "designation": "Full Stack developer",
+                "company": "LeapRobots LLP",
+                "start_date": "Dec 2024",
+                "end_date": "July 2026"
+            },
+            {
+                "designation": "Full Stack developer Intern",
+                "company": "Ineuron.ai",
+                "start_date": "Sept 2023",
+                "end_date": "Feb 2024"
+            }
+        ]
+    },
+    "education": [
+        {
+            "degree": "MCA",
+            "field": "Computer Application",
+            "institution": "Chandigarh University, Punjab",
+            "graduation_year": 2023
+        },
+        {
+            "degree": "BCA",
+            "field": "Computer Application",
+            "institution": "ABS Academy of Science Technology and Management, West Bengal",
+            "graduation_year": 2021
+        }
+    ],
+    "certifications": [],
+    "languages": []
+}

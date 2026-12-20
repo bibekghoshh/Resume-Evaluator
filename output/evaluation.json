@@ -1,0 +1,20 @@
+{
+    "candidate":{
+        "name":"Bibek Ghosh",
+        "email": "bibek@example.com",
+        "phone":"9876543210"
+    },
+    "skills":["Python","React","Node.js","Postgresql"],
+    "experience":{
+        "total_years":2,
+        "designation":"Full stack Developer"
+    },
+    "education":[
+        {
+            "degree":"B.Tech",
+            "field":"Computer science",
+            "institution":"XYZ university",
+            "Passout_year":2023
+        }
+    ]
+}
